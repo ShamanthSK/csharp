@@ -1,0 +1,30 @@
+﻿@model Employee_Entity.Models.Employee
+
+<h2>Delete Employee</h2>
+
+<h4>Are you sure you want to delete this employee?</h4>
+
+<div>
+    <p>Employee Number: @Model.Eno</p>
+
+    <p>Employee Name: @Model.Ename</p>
+
+    <p>Date of Joining: @Model.Doj.ToShortDateString()</p>
+
+    <p>Salary: @Model.Sal</p>
+</div>
+
+<form asp-action="Delete" method="post">
+
+    <input type="hidden" name="id" value="@Model.Eno" />
+
+    <button type="submit" class="btn btn-danger">
+        Confirm Delete
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>
+

@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Employee_Entity.Models.Employee>
+
+<h2>Employee Details</h2>
+
+<a asp-action="Create" class="btn btn-primary">
+    Add New Employee
+</a>
+
+<br />
+<br />
+
+<table class="table table-bordered">
+
+    <thead>
+        <tr>
+            <th>Employee No</th>
+            <th>Employee Name</th>
+            <th>Date of Joining</th>
+            <th>Salary</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Eno</td>
+                <td>@item.Ename</td>
+                <td>@item.Doj.ToShortDateString()</td>
+                <td>@item.Sal</td>
+
+                <td>
+                    <a asp-action="Edit"
+                       asp-route-id="@item.Eno"
+                       class="btn btn-warning">Edit</a>
+
+                    <a asp-action="Delete"
+                       asp-route-id="@item.Eno"
+                       class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>
