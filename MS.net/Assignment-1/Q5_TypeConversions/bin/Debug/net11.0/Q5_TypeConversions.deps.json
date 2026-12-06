@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Q5_TypeConversions/1.0.0": {
+        "runtime": {
+          "Q5_TypeConversions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Q5_TypeConversions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

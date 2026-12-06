@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.exe
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.deps.json
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.dll
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\bin\Debug\net11.0\Q1_NewsFeedApp.pdb
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.dll
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\refint\Q1_NewsFeedApp.dll
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.pdb
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsFeedApp.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\ref\Q1_NewsFeedApp.dll
+E:\C-DAC\MS.net\Assignment-4\Q1_NewsFeedApp\obj\Debug\net11.0\Q1_NewsF.77D0407D.Up2Date

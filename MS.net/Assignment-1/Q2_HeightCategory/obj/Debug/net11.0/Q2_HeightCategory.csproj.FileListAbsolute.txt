@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.exe
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.deps.json
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.dll
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\bin\Debug\net11.0\Q2_HeightCategory.pdb
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.dll
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\refint\Q2_HeightCategory.dll
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.pdb
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_HeightCategory.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\ref\Q2_HeightCategory.dll
+E:\C-DAC\MS.net\Assignment-1\Q2_HeightCategory\obj\Debug\net11.0\Q2_Heigh.63704E84.Up2Date

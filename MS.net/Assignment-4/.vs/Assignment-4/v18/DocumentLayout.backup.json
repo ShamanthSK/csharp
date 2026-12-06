@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C-DAC\\MS.net\\Assignment-4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Q1_NewsFeedApp\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticleCollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Q1_NewsFeedApp\\NewsArticleCollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Q1_NewsFeedApp\\NewsArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q1_NewsFeedApp.csproj",
+              "DocumentMoniker": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj",
+              "RelativeDocumentMoniker": "Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj",
+              "ToolTip": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj",
+              "RelativeToolTip": "Q1_NewsFeedApp\\Q1_NewsFeedApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T15:38:00.853Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Program.cs",
+              "RelativeDocumentMoniker": "Q1_NewsFeedApp\\Program.cs",
+              "ToolTip": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\Program.cs",
+              "RelativeToolTip": "Q1_NewsFeedApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:37:59.827Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewsArticleCollection.cs",
+              "DocumentMoniker": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticleCollection.cs",
+              "RelativeDocumentMoniker": "Q1_NewsFeedApp\\NewsArticleCollection.cs",
+              "ToolTip": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticleCollection.cs",
+              "RelativeToolTip": "Q1_NewsFeedApp\\NewsArticleCollection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:37:59.349Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "Q1_NewsFeedApp\\NewsArticle.cs",
+              "ToolTip": "E:\\C-DAC\\MS.net\\Assignment-4\\Q1_NewsFeedApp\\NewsArticle.cs",
+              "RelativeToolTip": "Q1_NewsFeedApp\\NewsArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:37:58.256Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

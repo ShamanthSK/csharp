@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Q1_CarRentalAgency/1.0.0": {
+        "runtime": {
+          "Q1_CarRentalAgency.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Q1_CarRentalAgency/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

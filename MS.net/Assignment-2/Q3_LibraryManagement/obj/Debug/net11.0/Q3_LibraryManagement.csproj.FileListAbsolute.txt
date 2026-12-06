@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.exe
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.deps.json
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.dll
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\bin\Debug\net11.0\Q3_LibraryManagement.pdb
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.dll
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\refint\Q3_LibraryManagement.dll
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.pdb
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_LibraryManagement.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\ref\Q3_LibraryManagement.dll
+E:\C-DAC\MS.net\Assignment-2\Q3_LibraryManagement\obj\Debug\net11.0\Q3_Libra.184E1725.Up2Date

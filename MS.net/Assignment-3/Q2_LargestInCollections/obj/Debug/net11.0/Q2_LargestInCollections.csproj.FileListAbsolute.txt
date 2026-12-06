@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.exe
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.deps.json
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\bin\Debug\net11.0\Q2_LargestInCollections.pdb
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\refint\Q2_LargestInCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.pdb
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_LargestInCollections.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\ref\Q2_LargestInCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q2_LargestInCollections\obj\Debug\net11.0\Q2_Large.B369FB95.Up2Date

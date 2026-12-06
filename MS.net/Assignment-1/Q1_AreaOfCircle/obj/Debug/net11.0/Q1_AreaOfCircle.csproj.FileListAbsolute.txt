@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.exe
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.deps.json
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.dll
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\bin\Debug\net11.0\Q1_AreaOfCircle.pdb
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.dll
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\refint\Q1_AreaOfCircle.dll
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.pdb
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaOfCircle.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\ref\Q1_AreaOfCircle.dll
+E:\C-DAC\MS.net\Assignment-1\Q1_AreaOfCircle\obj\Debug\net11.0\Q1_AreaO.2AF7DDA3.Up2Date

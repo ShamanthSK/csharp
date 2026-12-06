@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.exe
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.deps.json
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.dll
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\bin\Debug\net11.0\Q4_SecondsConverter.pdb
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.dll
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\refint\Q4_SecondsConverter.dll
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.pdb
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_SecondsConverter.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\ref\Q4_SecondsConverter.dll
+E:\C-DAC\MS.net\Assignment-1\Q4_SecondsConverter\obj\Debug\net11.0\Q4_Secon.75D95D79.Up2Date

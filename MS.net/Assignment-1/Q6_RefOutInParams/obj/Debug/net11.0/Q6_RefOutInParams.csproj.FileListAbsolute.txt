@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.exe
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.deps.json
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.dll
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\bin\Debug\net11.0\Q6_RefOutInParams.pdb
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.dll
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\refint\Q6_RefOutInParams.dll
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.pdb
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOutInParams.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\ref\Q6_RefOutInParams.dll
+E:\C-DAC\MS.net\Assignment-1\Q6_RefOutInParams\obj\Debug\net11.0\Q6_RefOu.C881F5BA.Up2Date

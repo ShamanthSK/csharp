@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.exe
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.deps.json
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.dll
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\bin\Debug\net11.0\Q1_QuizQuestion.pdb
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.dll
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\refint\Q1_QuizQuestion.dll
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.pdb
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQuestion.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\ref\Q1_QuizQuestion.dll
+E:\C-DAC\MS.net\Assignment-2\Q1_QuizQuestion\obj\Debug\net11.0\Q1_QuizQ.410D6B2B.Up2Date

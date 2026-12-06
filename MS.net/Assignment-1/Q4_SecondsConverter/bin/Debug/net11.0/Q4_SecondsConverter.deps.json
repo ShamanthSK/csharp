@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Q4_SecondsConverter/1.0.0": {
+        "runtime": {
+          "Q4_SecondsConverter.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Q4_SecondsConverter/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

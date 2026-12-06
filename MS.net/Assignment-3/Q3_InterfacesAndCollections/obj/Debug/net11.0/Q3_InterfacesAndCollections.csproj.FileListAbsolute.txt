@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.exe
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.deps.json
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\bin\Debug\net11.0\Q3_InterfacesAndCollections.pdb
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\refint\Q3_InterfacesAndCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.pdb
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_InterfacesAndCollections.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\ref\Q3_InterfacesAndCollections.dll
+E:\C-DAC\MS.net\Assignment-3\Q3_InterfacesAndCollections\obj\Debug\net11.0\Q3_Inter.503A28B6.Up2Date

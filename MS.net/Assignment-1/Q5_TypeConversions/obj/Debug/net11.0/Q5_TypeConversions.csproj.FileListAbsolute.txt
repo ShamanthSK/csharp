@@ -1,0 +1,16 @@
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.exe
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.deps.json
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.runtimeconfig.json
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.runtimeconfig.dev.json
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.dll
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\bin\Debug\net11.0\Q5_TypeConversions.pdb
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.GeneratedMSBuildEditorConfig.editorconfig
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.AssemblyInfoInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.AssemblyInfo.cs
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.csproj.CoreCompileInputs.cache
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.dll
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\refint\Q5_TypeConversions.dll
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.pdb
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeConversions.genruntimeconfig.cache
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\ref\Q5_TypeConversions.dll
+E:\C-DAC\MS.net\Assignment-1\Q5_TypeConversions\obj\Debug\net11.0\Q5_TypeC.DC774C84.Up2Date
